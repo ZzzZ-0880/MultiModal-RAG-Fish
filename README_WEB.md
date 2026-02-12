@@ -12,7 +12,7 @@ http://127.0.0.1:7862
 
 #### 方法 2：命令行启动
 ```bash
-cd G:\LangChain
+cd G:\LangChain   #代码所在地址
 python web_interface.py
 ```
 
@@ -53,7 +53,7 @@ python web_interface.py
 ###  文件说明
 
 - `web_interface.py` - Web 应用主程序
-- `fish.ipynb` - RAG 数据处理流程
+- `Demo.ipynb` - RAG 数据处理流程
 - `chroma_db_fish/` - 向量数据库目录
 - `start_web.bat` - 快速启动脚本
 
